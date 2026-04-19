@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">MiApp</string>
+    <string name="nombre_estudiante">Nombre del estudiante</string>
+    <string name="numero_ficha">Número de ficha</string>
+    <string name="guardar_estudiante">Guardar estudiante</string>
+</resources>
